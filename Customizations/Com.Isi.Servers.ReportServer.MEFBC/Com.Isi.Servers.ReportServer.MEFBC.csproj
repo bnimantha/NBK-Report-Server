@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{E5FDC341-64DD-4ABF-9609-B2CDFA561DC9}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Com.Isi.Servers.ReportServer.MEFBC</RootNamespace>
+    <AssemblyName>Com.Isi.Servers.ReportServer.MEFBC</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>..\..\Com.Isi.Servers.ReportServer\bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\..\Com.Isi.Servers.ReportServer\bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CashStatement.cs" />
+    <Compile Include="Commission_Report_Type_1.cs" />
+    <Compile Include="CustodianFees.cs" />
+    <Compile Include="CustomerHoldingStatement.cs" />
+    <Compile Include="CustomerListLoader.cs" />
+    <Compile Include="DailyRevenue.cs" />
+    <Compile Include="HoldingStatement.cs" />
+    <Compile Include="ManagementFees.cs" />
+    <Compile Include="NegativeBalance.cs" />
+    <Compile Include="OrderConfirmation.cs" />
+    <Compile Include="OrderConfirmation_By_AvgPrice.cs" />
+    <Compile Include="OrderConfirmation_By_AvgPrice_Exchange.cs" />
+    <Compile Include="OrderConfirmation_Exchange.cs" />
+    <Compile Include="Order_Confirmation_FD.cs" />
+    <Compile Include="Order_Confirmation_FD_By_AVGPrice.cs" />
+    <Compile Include="Order_Confirmation_FD_By_Price.cs" />
+    <Compile Include="Order_Confirmation_FD_Custodian.cs" />
+    <Compile Include="Order_Confirmation_FD_Summary.cs" />
+    <Compile Include="PortfolioEvaluation.cs" />
+    <Compile Include="PortfolioEvaluationMini.cs" />
+    <Compile Include="PortfolioEvaluation_XML.cs" />
+    <Compile Include="PortfolioOrderConfirmation_By_AvgPrice_Exchange.cs" />
+    <Compile Include="PortfolioOrderConfirmation_Exchange.cs" />
+    <Compile Include="PortFolio_CashStatement.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ReportServer_NBK.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SecondaryCommissinCalculator.cs" />
+    <Compile Include="SubPortfolioEvaluation.cs" />
+    <Compile Include="SubPortfolioEvaluationMini.cs" />
+    <Compile Include="SubPortfolioEvaluation_XML.cs" />
+    <Compile Include="UpdatePeakNegative.cs" />
+    <Compile Include="WithdrawalMemo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Com.Isi.Servers.ReportServer.Utils\Com.Isi.Servers.ReportServer.Utils.csproj">
+      <Project>{451d2d3b-73ec-4852-a35e-d457311e325f}</Project>
+      <Name>Com.Isi.Servers.ReportServer.Utils</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\Com.Isi.Servers.ReportServer\Com.Isi.Servers.ReportServer.csproj">
+      <Project>{410a2efc-6305-43dd-b2cb-68b68cc5ebdd}</Project>
+      <Name>Com.Isi.Servers.ReportServer</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Configs\Config_MEFBC.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

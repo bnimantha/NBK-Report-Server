@@ -1,0 +1,18 @@
+<Configuration>
+			<JobList>
+       <JobDefinition>
+					<ReportName>Holding Report</ReportName>
+          <ReportExportName>HS</ReportExportName>
+					<ReportFileName>Holding_Statement_ALAMIN</ReportFileName>
+					<ClassDefinition>HoldingStatement</ClassDefinition>
+					<Selected>false</Selected>
+				</JobDefinition>
+				<JobDefinition>
+					<ReportName>Cash Statement</ReportName>
+          <ReportExportName>CS</ReportExportName>
+          <ReportFileName>Customer_Statement_ALAMIN</ReportFileName>
+					<ClassDefinition>CashStatement</ClassDefinition>
+					<Selected>false</Selected>
+				</JobDefinition>
+			</JobList>
+</Configuration>

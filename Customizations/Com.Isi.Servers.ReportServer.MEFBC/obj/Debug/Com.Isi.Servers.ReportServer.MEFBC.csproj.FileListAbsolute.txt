@@ -1,0 +1,15 @@
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Servers.ReportServer\bin\Debug\Configs\Config_MEFBC.xml
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Servers.ReportServer\bin\Debug\Com.Isi.Servers.ReportServer.MEFBC.dll
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Servers.ReportServer\bin\Debug\Com.Isi.Servers.ReportServer.MEFBC.pdb
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.MEFBC\obj\Debug\Com.Isi.Servers.ReportServer.MEFBC.csproj.CoreCompileInputs.cache
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.MEFBC\obj\Debug\Com.Isi.Servers.ReportServer.MEFBC.csproj.CopyComplete
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.MEFBC\obj\Debug\Com.Isi.Servers.ReportServer.MEFBC.dll
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.MEFBC\obj\Debug\Com.Isi.Servers.ReportServer.MEFBC.pdb
+C:\Report_Server\Com.Isi.Servers.ReportServer\bin\Debug\Configs\Config_MEFBC.xml
+C:\Report_Server\Com.Isi.Servers.ReportServer\bin\Debug\Com.Isi.Servers.ReportServer.MEFBC.dll
+C:\Report_Server\Com.Isi.Servers.ReportServer\bin\Debug\Com.Isi.Servers.ReportServer.MEFBC.pdb
+C:\Report_Server\Customizations\Com.Isi.Servers.ReportServer.MEFBC\obj\Debug\Com.Isi.Servers.ReportServer.MEFBC.csproj.AssemblyReference.cache
+C:\Report_Server\Customizations\Com.Isi.Servers.ReportServer.MEFBC\obj\Debug\Com.Isi.Servers.ReportServer.MEFBC.csproj.CoreCompileInputs.cache
+C:\Report_Server\Customizations\Com.Isi.Servers.ReportServer.MEFBC\obj\Debug\Com.Isi..B221A29E.Up2Date
+C:\Report_Server\Customizations\Com.Isi.Servers.ReportServer.MEFBC\obj\Debug\Com.Isi.Servers.ReportServer.MEFBC.dll
+C:\Report_Server\Customizations\Com.Isi.Servers.ReportServer.MEFBC\obj\Debug\Com.Isi.Servers.ReportServer.MEFBC.pdb

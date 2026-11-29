@@ -1,0 +1,16 @@
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Servers.ReportServer\bin\Release\Configs\Config_SFB.xml
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Servers.ReportServer\bin\Release\Com.Isi.Servers.ReportServer.SFB.dll
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Servers.ReportServer\bin\Release\Com.Isi.Servers.ReportServer.SFB.pdb
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.SFB\obj\Release\Com.Isi.Servers.ReportServer.SFB.csproj.AssemblyReference.cache
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.SFB\obj\Release\Com.Isi.Servers.ReportServer.SFB.csproj.CoreCompileInputs.cache
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.SFB\obj\Release\Com.Isi.Servers.ReportServer.SFB.csproj.CopyComplete
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.SFB\obj\Release\Com.Isi.Servers.ReportServer.SFB.dll
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.SFB\obj\Release\Com.Isi.Servers.ReportServer.SFB.pdb
+C:\Report_Server\Com.Isi.Servers.ReportServer\bin\Release\Configs\Config_SFB.xml
+C:\Report_Server\Com.Isi.Servers.ReportServer\bin\Release\Com.Isi.Servers.ReportServer.SFB.dll
+C:\Report_Server\Com.Isi.Servers.ReportServer\bin\Release\Com.Isi.Servers.ReportServer.SFB.pdb
+C:\Report_Server\Customizations\Com.Isi.Servers.ReportServer.SFB\obj\Release\Com.Isi.Servers.ReportServer.SFB.csproj.AssemblyReference.cache
+C:\Report_Server\Customizations\Com.Isi.Servers.ReportServer.SFB\obj\Release\Com.Isi.Servers.ReportServer.SFB.csproj.CoreCompileInputs.cache
+C:\Report_Server\Customizations\Com.Isi.Servers.ReportServer.SFB\obj\Release\Com.Isi.Servers.ReportServer.SFB.dll
+C:\Report_Server\Customizations\Com.Isi.Servers.ReportServer.SFB\obj\Release\Com.Isi.Servers.ReportServer.SFB.pdb
+C:\Report_Server\Customizations\Com.Isi.Servers.ReportServer.SFB\obj\Release\Com.Isi..B067C8C0.Up2Date

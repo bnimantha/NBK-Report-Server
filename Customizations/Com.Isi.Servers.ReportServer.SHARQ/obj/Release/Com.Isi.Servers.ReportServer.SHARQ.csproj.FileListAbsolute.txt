@@ -1,0 +1,16 @@
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Servers.ReportServer\bin\Release\Configs\Config_SHARQ.xml
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Servers.ReportServer\bin\Release\Com.Isi.Servers.ReportServer.SHARQ.dll
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Servers.ReportServer\bin\Release\Com.Isi.Servers.ReportServer.SHARQ.pdb
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.SHARQ\obj\Release\Com.Isi.Servers.ReportServer.SHARQ.csproj.AssemblyReference.cache
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.SHARQ\obj\Release\Com.Isi.Servers.ReportServer.SHARQ.csproj.CoreCompileInputs.cache
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.SHARQ\obj\Release\Com.Isi.Servers.ReportServer.SHARQ.csproj.CopyComplete
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.SHARQ\obj\Release\Com.Isi.Servers.ReportServer.SHARQ.dll
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.SHARQ\obj\Release\Com.Isi.Servers.ReportServer.SHARQ.pdb
+C:\Report_Server\Com.Isi.Servers.ReportServer\bin\Release\Configs\Config_SHARQ.xml
+C:\Report_Server\Com.Isi.Servers.ReportServer\bin\Release\Com.Isi.Servers.ReportServer.SHARQ.dll
+C:\Report_Server\Com.Isi.Servers.ReportServer\bin\Release\Com.Isi.Servers.ReportServer.SHARQ.pdb
+C:\Report_Server\Customizations\Com.Isi.Servers.ReportServer.SHARQ\obj\Release\Com.Isi.Servers.ReportServer.SHARQ.csproj.AssemblyReference.cache
+C:\Report_Server\Customizations\Com.Isi.Servers.ReportServer.SHARQ\obj\Release\Com.Isi.Servers.ReportServer.SHARQ.csproj.CoreCompileInputs.cache
+C:\Report_Server\Customizations\Com.Isi.Servers.ReportServer.SHARQ\obj\Release\Com.Isi.Servers.ReportServer.SHARQ.dll
+C:\Report_Server\Customizations\Com.Isi.Servers.ReportServer.SHARQ\obj\Release\Com.Isi.Servers.ReportServer.SHARQ.pdb
+C:\Report_Server\Customizations\Com.Isi.Servers.ReportServer.SHARQ\obj\Release\Com.Isi..B28D73BA.Up2Date
