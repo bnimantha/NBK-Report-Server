@@ -1,0 +1,46 @@
+<Configuration>
+  <JobList>
+    <JobDefinition>
+      <ReportName>Holding Report</ReportName>
+      <ReportExportName>HS</ReportExportName>
+      <ReportFileName>Holding_Statement_KFIC</ReportFileName>
+      <ClassDefinition>HoldingStatement</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>Cash Statement Report</ReportName>
+      <ReportExportName>CS</ReportExportName>
+      <ReportFileName>Cash_Transaction_Statement_KFIC</ReportFileName>
+      <ClassDefinition>CashStatement</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>Portfolio Evaluation Report</ReportName>
+      <ReportExportName>PE</ReportExportName>
+      <ReportFileName>Portfolio_Evaluation_v2</ReportFileName>
+      <ClassDefinition>PortfolioEvaluation</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>KCC PDF File Splitter</ReportName>
+      <ReportExportName>KCC</ReportExportName>
+      <ReportFileName></ReportFileName>
+      <ClassDefinition>KCCPdfSplitter</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>KCC Weekly PDF File Splitter</ReportName>
+      <ReportExportName>KCCW</ReportExportName>
+      <ReportFileName></ReportFileName>
+      <ClassDefinition>KCCPdfSplitterWeekly</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>Update Peak Negative</ReportName>
+      <ReportExportName>PN</ReportExportName>
+      <ReportFileName></ReportFileName>
+      <ClassDefinition>UpdatePeakNegative</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>
+  </JobList>
+</Configuration>

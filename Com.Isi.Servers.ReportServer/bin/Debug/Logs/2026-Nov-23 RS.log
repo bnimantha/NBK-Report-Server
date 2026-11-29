@@ -1,0 +1,410 @@
+23/11/2026 08:50:07 - ***********************************************************************************************************************************
+23/11/2026 08:50:07 - ***********************************************************************************************************************************
+23/11/2026 08:50:07 - Report Server Started. Version : 2.54.0.0 - NBK Customization Version 2.54.0.0
+23/11/2026 08:50:07 - 23/11/2026 08:50:07 AM Before the DB Call.
+23/11/2026 08:50:07 AM After the DB Call. select * from M05_BRANCHES_ALL
+
+23/11/2026 08:50:07 - 23/11/2026 08:50:07 AM Before the DB Call.
+23/11/2026 08:50:07 AM After the DB Call. select * from M53_LOCATIONS_ALL where M53_INSTITUTE_ID=0
+
+23/11/2026 08:50:08 - Report Server Loading...
+23/11/2026 08:50:09 - Report Server Loaded.
+23/11/2026 08:50:19 - 23/11/2026 08:50:19 AM Before the DB Call.
+23/11/2026 08:50:19 AM After the DB Call. select * from M53_LOCATIONS_ALL where M53_INSTITUTE_ID=1
+
+23/11/2026 08:50:39 - 23/11/2026 08:50:32 AM Before the DB Call.
+23/11/2026 08:50:39 AM After the DB Call. SELECT * FROM M01_CUSTOMER_ACCOUNTS_V WHERE U05_BRANCH_ID = 1 AND M01_SIGNUP_LOCATION=2 and cust_status <> 8 ORDER BY m01_login_id DESC
+
+23/11/2026 08:50:39 - Customer List Loaded. 
+23/11/2026 08:50:39 - Report Generation Starting...
+23/11/2026 08:50:51 - Report Generation Started.
+23/11/2026 08:50:51 - Export Folder 'CR_20261123' is Ready.
+23/11/2026 08:50:51 - Cash Statement Report Creation Started.
+23/11/2026 08:50:51 - ---------------------------------------------------------------------------------------------
+23/11/2026 08:50:51 - 23/11/2026 08:50:51 AM Before the DB Call.
+23/11/2026 08:50:51 AM After the DB Call. report_server_consildated_pkg.sp_get_all_customers
+23/11/2026 08:50:51 AM Before the DB Call.
+23/11/2026 08:50:51 AM After the DB Call. report_server_consildated_pkg.sp_trading_summary_details
+
+23/11/2026 08:50:52 - 23/11/2026 08:50:51 AM Before the DB Call.
+23/11/2026 08:50:52 AM After the DB Call. report_server_consildated_pkg.sp_activity_summary_details
+
+23/11/2026 08:50:52 - Customer Cash Account Summary Download Over
+23/11/2026 08:50:52 - 23/11/2026 08:50:52 AM Before the DB Call.
+23/11/2026 08:50:52 AM After the DB Call. report_server_consildated_pkg.sp_allocation_by_geo_focus
+
+23/11/2026 08:50:52 - Customer Cash Account Summary Download Over
+23/11/2026 08:50:52 - 23/11/2026 08:50:52 AM Before the DB Call.
+23/11/2026 08:50:52 AM After the DB Call. report_server_consildated_pkg.sp_holdingsummarydetails
+
+23/11/2026 08:50:52 - Customer Cash Account Summary Download Over
+23/11/2026 08:50:54 - 23/11/2026 08:50:52 AM Before the DB Call.
+23/11/2026 08:50:54 AM After the DB Call. report_server_consildated_pkg.sp_cashsummarydetails
+
+23/11/2026 08:50:54 - Customer Cash Account Summary Download Over
+23/11/2026 08:50:54 - 23/11/2026 08:50:54 AM Before the DB Call.
+23/11/2026 08:50:54 AM After the DB Call. pkg_dc_portfolio_eval_rpt.sp_get_cash_ac_summ
+
+23/11/2026 08:50:54 - Customer Cash Account Summary Download Over
+23/11/2026 08:50:54 - Customer (1932549) Portfolio Details Download Started.
+23/11/2026 08:50:55 - 23/11/2026 08:50:54 AM Before the DB Call.
+23/11/2026 08:50:55 AM After the DB Call. pkg_dc_portfolio_eval_rpt.sp_get_portfolio_data
+
+23/11/2026 08:50:55 - Customer Portfolio Details Download Over
+23/11/2026 08:50:55 - 23/11/2026 08:50:55 AM Before the DB Call.
+23/11/2026 08:50:55 AM After the DB Call. report_server_consildated_pkg.sp_cliant_activity_report
+
+23/11/2026 08:50:55 - Customer Cash Account Summary Download Over
+23/11/2026 08:50:55 - Customer Cash Account Summary Download Over
+23/11/2026 08:50:56 - Before exporting report.
+23/11/2026 08:50:59 - After exporting report.
+23/11/2026 08:50:59 - Cash Statement Report Created for Customer: PEREIRA V HARRY - Login: 43689 - Mubasher No: 1932549
+23/11/2026 08:50:59 - Before exporting report.
+23/11/2026 08:51:00 - After exporting report.
+23/11/2026 08:51:00 - Cash Statement Report Created for Customer: PEREIRA V HARRY - Login: 43689 - Mubasher No: 1932549
+23/11/2026 08:51:00 - Cash Statement Report Creation Over
+23/11/2026 08:51:00 - Report Generation is Completed..
+23/11/2026 08:51:00 - Report Generation Over.
+23/11/2026 08:51:59 - Report Generation Starting...
+23/11/2026 08:52:11 - Report Generation Started.
+23/11/2026 08:52:11 - Export Folder 'CR_20261123' is Ready.
+23/11/2026 08:52:11 - Cash Statement Report Creation Started.
+23/11/2026 08:52:11 - ---------------------------------------------------------------------------------------------
+23/11/2026 08:52:11 - 23/11/2026 08:52:11 AM Before the DB Call.
+23/11/2026 08:52:11 AM After the DB Call. report_server_consildated_pkg.sp_get_all_customers
+23/11/2026 08:52:11 AM Before the DB Call.
+23/11/2026 08:52:11 AM After the DB Call. report_server_consildated_pkg.sp_trading_summary_details
+
+23/11/2026 08:52:11 - 23/11/2026 08:52:11 AM Before the DB Call.
+23/11/2026 08:52:11 AM After the DB Call. report_server_consildated_pkg.sp_activity_summary_details
+
+23/11/2026 08:52:11 - Customer Cash Account Summary Download Over
+23/11/2026 08:52:11 - 23/11/2026 08:52:11 AM Before the DB Call.
+23/11/2026 08:52:11 AM After the DB Call. report_server_consildated_pkg.sp_allocation_by_geo_focus
+
+23/11/2026 08:52:11 - Customer Cash Account Summary Download Over
+23/11/2026 08:52:11 - 23/11/2026 08:52:11 AM Before the DB Call.
+23/11/2026 08:52:11 AM After the DB Call. report_server_consildated_pkg.sp_holdingsummarydetails
+
+23/11/2026 08:52:11 - Customer Cash Account Summary Download Over
+23/11/2026 08:52:11 - 23/11/2026 08:52:11 AM Before the DB Call.
+23/11/2026 08:52:11 AM After the DB Call. report_server_consildated_pkg.sp_cashsummarydetails
+
+23/11/2026 08:52:11 - Customer Cash Account Summary Download Over
+23/11/2026 08:52:11 - 23/11/2026 08:52:11 AM Before the DB Call.
+23/11/2026 08:52:11 AM After the DB Call. pkg_dc_portfolio_eval_rpt.sp_get_cash_ac_summ
+
+23/11/2026 08:52:11 - Customer Cash Account Summary Download Over
+23/11/2026 08:52:11 - Customer (1932549) Portfolio Details Download Started.
+23/11/2026 08:52:12 - 23/11/2026 08:52:11 AM Before the DB Call.
+23/11/2026 08:52:12 AM After the DB Call. pkg_dc_portfolio_eval_rpt.sp_get_portfolio_data
+
+23/11/2026 08:52:12 - Customer Portfolio Details Download Over
+23/11/2026 08:52:12 - 23/11/2026 08:52:12 AM Before the DB Call.
+23/11/2026 08:52:12 AM After the DB Call. report_server_consildated_pkg.sp_cliant_activity_report
+
+23/11/2026 08:52:12 - Customer Cash Account Summary Download Over
+23/11/2026 08:52:12 - Customer Cash Account Summary Download Over
+23/11/2026 08:52:12 - Before exporting report.
+23/11/2026 08:52:13 - After exporting report.
+23/11/2026 08:52:13 - Cash Statement Report Created for Customer: PEREIRA V HARRY - Login: 43689 - Mubasher No: 1932549
+23/11/2026 08:52:13 - Before exporting report.
+23/11/2026 08:52:14 - After exporting report.
+23/11/2026 08:52:14 - Cash Statement Report Created for Customer: PEREIRA V HARRY - Login: 43689 - Mubasher No: 1932549
+23/11/2026 08:52:14 - Cash Statement Report Creation Over
+23/11/2026 08:52:14 - Report Generation is Completed..
+23/11/2026 08:52:14 - Report Generation Over.
+23/11/2026 08:55:09 - Report Generation Starting...
+23/11/2026 08:55:22 - Report Generation Started.
+23/11/2026 08:55:22 - Export Folder 'CR_20261123' is Ready.
+23/11/2026 08:55:22 - Cash Statement Report Creation Started.
+23/11/2026 08:55:22 - ---------------------------------------------------------------------------------------------
+23/11/2026 08:55:22 - 23/11/2026 08:55:22 AM Before the DB Call.
+23/11/2026 08:55:22 AM After the DB Call. report_server_consildated_pkg.sp_get_all_customers
+23/11/2026 08:55:22 AM Before the DB Call.
+23/11/2026 08:55:22 AM After the DB Call. report_server_consildated_pkg.sp_trading_summary_details
+
+23/11/2026 08:55:22 - 23/11/2026 08:55:22 AM Before the DB Call.
+23/11/2026 08:55:22 AM After the DB Call. report_server_consildated_pkg.sp_activity_summary_details
+
+23/11/2026 08:55:22 - Customer Cash Account Summary Download Over
+23/11/2026 08:55:22 - 23/11/2026 08:55:22 AM Before the DB Call.
+23/11/2026 08:55:22 AM After the DB Call. report_server_consildated_pkg.sp_allocation_by_geo_focus
+
+23/11/2026 08:55:22 - Customer Cash Account Summary Download Over
+23/11/2026 08:55:22 - 23/11/2026 08:55:22 AM Before the DB Call.
+23/11/2026 08:55:22 AM After the DB Call. report_server_consildated_pkg.sp_holdingsummarydetails
+
+23/11/2026 08:55:22 - Customer Cash Account Summary Download Over
+23/11/2026 08:55:22 - 23/11/2026 08:55:22 AM Before the DB Call.
+23/11/2026 08:55:22 AM After the DB Call. report_server_consildated_pkg.sp_cashsummarydetails
+
+23/11/2026 08:55:22 - Customer Cash Account Summary Download Over
+23/11/2026 08:55:22 - 23/11/2026 08:55:22 AM Before the DB Call.
+23/11/2026 08:55:22 AM After the DB Call. pkg_dc_portfolio_eval_rpt.sp_get_cash_ac_summ
+
+23/11/2026 08:55:22 - Customer Cash Account Summary Download Over
+23/11/2026 08:55:22 - Customer (1932549) Portfolio Details Download Started.
+23/11/2026 08:55:22 - 23/11/2026 08:55:22 AM Before the DB Call.
+23/11/2026 08:55:22 AM After the DB Call. pkg_dc_portfolio_eval_rpt.sp_get_portfolio_data
+
+23/11/2026 08:55:22 - Customer Portfolio Details Download Over
+23/11/2026 08:55:22 - 23/11/2026 08:55:22 AM Before the DB Call.
+23/11/2026 08:55:22 AM After the DB Call. report_server_consildated_pkg.sp_cliant_activity_report
+
+23/11/2026 08:55:22 - Customer Cash Account Summary Download Over
+23/11/2026 08:55:22 - Customer Cash Account Summary Download Over
+23/11/2026 08:55:22 - Before exporting report.
+23/11/2026 08:55:24 - After exporting report.
+23/11/2026 08:55:24 - Cash Statement Report Created for Customer: PEREIRA V HARRY - Login: 43689 - Mubasher No: 1932549
+23/11/2026 08:55:24 - Before exporting report.
+23/11/2026 08:55:25 - After exporting report.
+23/11/2026 08:55:25 - Cash Statement Report Created for Customer: PEREIRA V HARRY - Login: 43689 - Mubasher No: 1932549
+23/11/2026 08:55:25 - Cash Statement Report Creation Over
+23/11/2026 08:55:25 - Report Generation is Completed..
+23/11/2026 08:55:25 - Report Generation Over.
+23/11/2026 09:02:22 - Report Generation Starting...
+23/11/2026 09:02:34 - Report Generation Started.
+23/11/2026 09:02:34 - Export Folder 'CR_20261123' is Ready.
+23/11/2026 09:02:34 - Cash Statement Report Creation Started.
+23/11/2026 09:02:34 - ---------------------------------------------------------------------------------------------
+23/11/2026 09:02:34 - 23/11/2026 09:02:34 AM Before the DB Call.
+23/11/2026 09:02:34 AM After the DB Call. report_server_consildated_pkg.sp_get_all_customers
+23/11/2026 09:02:34 AM Before the DB Call.
+23/11/2026 09:02:34 AM After the DB Call. report_server_consildated_pkg.sp_trading_summary_details
+
+23/11/2026 09:02:34 - 23/11/2026 09:02:34 AM Before the DB Call.
+23/11/2026 09:02:34 AM After the DB Call. report_server_consildated_pkg.sp_activity_summary_details
+
+23/11/2026 09:02:34 - Customer Cash Account Summary Download Over
+23/11/2026 09:02:34 - 23/11/2026 09:02:34 AM Before the DB Call.
+23/11/2026 09:02:34 AM After the DB Call. report_server_consildated_pkg.sp_allocation_by_geo_focus
+
+23/11/2026 09:02:34 - Customer Cash Account Summary Download Over
+23/11/2026 09:02:34 - 23/11/2026 09:02:34 AM Before the DB Call.
+23/11/2026 09:02:34 AM After the DB Call. report_server_consildated_pkg.sp_holdingsummarydetails
+
+23/11/2026 09:02:34 - Customer Cash Account Summary Download Over
+23/11/2026 09:02:34 - 23/11/2026 09:02:34 AM Before the DB Call.
+23/11/2026 09:02:34 AM After the DB Call. report_server_consildated_pkg.sp_cashsummarydetails
+
+23/11/2026 09:02:34 - Customer Cash Account Summary Download Over
+23/11/2026 09:02:34 - 23/11/2026 09:02:34 AM Before the DB Call.
+23/11/2026 09:02:34 AM After the DB Call. pkg_dc_portfolio_eval_rpt.sp_get_cash_ac_summ
+
+23/11/2026 09:02:34 - Customer Cash Account Summary Download Over
+23/11/2026 09:02:34 - Customer (1932549) Portfolio Details Download Started.
+23/11/2026 09:02:34 - 23/11/2026 09:02:34 AM Before the DB Call.
+23/11/2026 09:02:34 AM After the DB Call. pkg_dc_portfolio_eval_rpt.sp_get_portfolio_data
+
+23/11/2026 09:02:34 - Customer Portfolio Details Download Over
+23/11/2026 09:02:34 - 23/11/2026 09:02:34 AM Before the DB Call.
+23/11/2026 09:02:34 AM After the DB Call. report_server_consildated_pkg.sp_cliant_activity_report
+
+23/11/2026 09:02:34 - Customer Cash Account Summary Download Over
+23/11/2026 09:02:34 - Customer Cash Account Summary Download Over
+23/11/2026 09:02:34 - Before exporting report.
+23/11/2026 09:02:36 - After exporting report.
+23/11/2026 09:02:36 - Cash Statement Report Created for Customer: PEREIRA V HARRY - Login: 43689 - Mubasher No: 1932549
+23/11/2026 09:02:36 - Before exporting report.
+23/11/2026 09:02:37 - After exporting report.
+23/11/2026 09:02:37 - Cash Statement Report Created for Customer: PEREIRA V HARRY - Login: 43689 - Mubasher No: 1932549
+23/11/2026 09:02:37 - Cash Statement Report Creation Over
+23/11/2026 09:02:37 - Report Generation is Completed..
+23/11/2026 09:02:37 - Report Generation Over.
+23/11/2026 09:04:34 - Report Generation Starting...
+23/11/2026 09:04:46 - Report Generation Started.
+23/11/2026 09:04:46 - Export Folder 'CR_20261123' is Ready.
+23/11/2026 09:04:46 - Cash Statement Report Creation Started.
+23/11/2026 09:04:46 - ---------------------------------------------------------------------------------------------
+23/11/2026 09:04:46 - 23/11/2026 09:04:46 AM Before the DB Call.
+23/11/2026 09:04:46 AM After the DB Call. report_server_consildated_pkg.sp_get_all_customers
+23/11/2026 09:04:46 AM Before the DB Call.
+23/11/2026 09:04:46 AM After the DB Call. report_server_consildated_pkg.sp_trading_summary_details
+
+23/11/2026 09:04:46 - 23/11/2026 09:04:46 AM Before the DB Call.
+23/11/2026 09:04:46 AM After the DB Call. report_server_consildated_pkg.sp_activity_summary_details
+
+23/11/2026 09:04:46 - Customer Cash Account Summary Download Over
+23/11/2026 09:04:46 - 23/11/2026 09:04:46 AM Before the DB Call.
+23/11/2026 09:04:46 AM After the DB Call. report_server_consildated_pkg.sp_allocation_by_geo_focus
+
+23/11/2026 09:04:46 - Customer Cash Account Summary Download Over
+23/11/2026 09:04:46 - 23/11/2026 09:04:46 AM Before the DB Call.
+23/11/2026 09:04:46 AM After the DB Call. report_server_consildated_pkg.sp_holdingsummarydetails
+
+23/11/2026 09:04:46 - Customer Cash Account Summary Download Over
+23/11/2026 09:04:46 - 23/11/2026 09:04:46 AM Before the DB Call.
+23/11/2026 09:04:46 AM After the DB Call. report_server_consildated_pkg.sp_cashsummarydetails
+
+23/11/2026 09:04:46 - Customer Cash Account Summary Download Over
+23/11/2026 09:04:46 - 23/11/2026 09:04:46 AM Before the DB Call.
+23/11/2026 09:04:46 AM After the DB Call. pkg_dc_portfolio_eval_rpt.sp_get_cash_ac_summ
+
+23/11/2026 09:04:46 - Customer Cash Account Summary Download Over
+23/11/2026 09:04:46 - Customer (1932549) Portfolio Details Download Started.
+23/11/2026 09:04:46 - 23/11/2026 09:04:46 AM Before the DB Call.
+23/11/2026 09:04:46 AM After the DB Call. pkg_dc_portfolio_eval_rpt.sp_get_portfolio_data
+
+23/11/2026 09:04:46 - Customer Portfolio Details Download Over
+23/11/2026 09:04:46 - 23/11/2026 09:04:46 AM Before the DB Call.
+23/11/2026 09:04:46 AM After the DB Call. report_server_consildated_pkg.sp_cliant_activity_report
+
+23/11/2026 09:04:46 - Customer Cash Account Summary Download Over
+23/11/2026 09:04:46 - Customer Cash Account Summary Download Over
+23/11/2026 09:04:46 - Before exporting report.
+23/11/2026 09:04:48 - After exporting report.
+23/11/2026 09:04:48 - Cash Statement Report Created for Customer: PEREIRA V HARRY - Login: 43689 - Mubasher No: 1932549
+23/11/2026 09:04:48 - Before exporting report.
+23/11/2026 09:04:49 - After exporting report.
+23/11/2026 09:04:49 - Cash Statement Report Created for Customer: PEREIRA V HARRY - Login: 43689 - Mubasher No: 1932549
+23/11/2026 09:04:49 - Cash Statement Report Creation Over
+23/11/2026 09:04:49 - Report Generation is Completed..
+23/11/2026 09:04:49 - Report Generation Over.
+23/11/2026 09:08:06 - Report Generation Starting...
+23/11/2026 09:08:19 - Report Generation Started.
+23/11/2026 09:08:19 - Export Folder 'CR_20261123' is Ready.
+23/11/2026 09:08:19 - Cash Statement Report Creation Started.
+23/11/2026 09:08:19 - ---------------------------------------------------------------------------------------------
+23/11/2026 09:08:19 - 23/11/2026 09:08:19 AM Before the DB Call.
+23/11/2026 09:08:19 AM After the DB Call. report_server_consildated_pkg.sp_get_all_customers
+23/11/2026 09:08:19 AM Before the DB Call.
+23/11/2026 09:08:19 AM After the DB Call. report_server_consildated_pkg.sp_trading_summary_details
+
+23/11/2026 09:08:19 - 23/11/2026 09:08:19 AM Before the DB Call.
+23/11/2026 09:08:19 AM After the DB Call. report_server_consildated_pkg.sp_activity_summary_details
+
+23/11/2026 09:08:19 - Customer Cash Account Summary Download Over
+23/11/2026 09:08:19 - 23/11/2026 09:08:19 AM Before the DB Call.
+23/11/2026 09:08:19 AM After the DB Call. report_server_consildated_pkg.sp_allocation_by_geo_focus
+
+23/11/2026 09:08:19 - Customer Cash Account Summary Download Over
+23/11/2026 09:08:19 - 23/11/2026 09:08:19 AM Before the DB Call.
+23/11/2026 09:08:19 AM After the DB Call. report_server_consildated_pkg.sp_holdingsummarydetails
+
+23/11/2026 09:08:19 - Customer Cash Account Summary Download Over
+23/11/2026 09:08:19 - 23/11/2026 09:08:19 AM Before the DB Call.
+23/11/2026 09:08:19 AM After the DB Call. report_server_consildated_pkg.sp_cashsummarydetails
+
+23/11/2026 09:08:19 - Customer Cash Account Summary Download Over
+23/11/2026 09:08:19 - 23/11/2026 09:08:19 AM Before the DB Call.
+23/11/2026 09:08:19 AM After the DB Call. pkg_dc_portfolio_eval_rpt.sp_get_cash_ac_summ
+
+23/11/2026 09:08:19 - Customer Cash Account Summary Download Over
+23/11/2026 09:08:19 - Customer (1932549) Portfolio Details Download Started.
+23/11/2026 09:08:19 - 23/11/2026 09:08:19 AM Before the DB Call.
+23/11/2026 09:08:19 AM After the DB Call. pkg_dc_portfolio_eval_rpt.sp_get_portfolio_data
+
+23/11/2026 09:08:19 - Customer Portfolio Details Download Over
+23/11/2026 09:08:19 - 23/11/2026 09:08:19 AM Before the DB Call.
+23/11/2026 09:08:19 AM After the DB Call. report_server_consildated_pkg.sp_cliant_activity_report
+
+23/11/2026 09:08:19 - Customer Cash Account Summary Download Over
+23/11/2026 09:08:19 - Customer Cash Account Summary Download Over
+23/11/2026 09:08:19 - Before exporting report.
+23/11/2026 09:08:20 - After exporting report.
+23/11/2026 09:08:20 - Cash Statement Report Created for Customer: PEREIRA V HARRY - Login: 43689 - Mubasher No: 1932549
+23/11/2026 09:08:20 - Before exporting report.
+23/11/2026 09:08:21 - After exporting report.
+23/11/2026 09:08:21 - Cash Statement Report Created for Customer: PEREIRA V HARRY - Login: 43689 - Mubasher No: 1932549
+23/11/2026 09:08:21 - Cash Statement Report Creation Over
+23/11/2026 09:08:21 - Report Generation is Completed..
+23/11/2026 09:08:21 - Report Generation Over.
+24/11/2026 08:18:00 - Report Generation Starting...
+24/11/2026 08:18:12 - Report Generation Started.
+24/11/2026 08:18:12 - Export Folder 'CR_20261124' is Ready.
+24/11/2026 08:18:12 - Cash Statement Report Creation Started.
+24/11/2026 08:18:13 - ---------------------------------------------------------------------------------------------
+24/11/2026 08:18:13 - 24/11/2026 08:18:13 AM Before the DB Call.
+24/11/2026 08:18:13 AM After the DB Call. report_server_consildated_pkg.sp_get_all_customers
+24/11/2026 08:18:13 AM Before the DB Call.
+24/11/2026 08:18:13 AM After the DB Call. report_server_consildated_pkg.sp_trading_summary_details
+
+24/11/2026 08:18:13 - 24/11/2026 08:18:13 AM Before the DB Call.
+24/11/2026 08:18:13 AM After the DB Call. report_server_consildated_pkg.sp_activity_summary_details
+
+24/11/2026 08:18:13 - Customer Cash Account Summary Download Over
+24/11/2026 08:18:13 - 24/11/2026 08:18:13 AM Before the DB Call.
+24/11/2026 08:18:13 AM After the DB Call. report_server_consildated_pkg.sp_allocation_by_geo_focus
+
+24/11/2026 08:18:13 - Customer Cash Account Summary Download Over
+24/11/2026 08:18:13 - 24/11/2026 08:18:13 AM Before the DB Call.
+24/11/2026 08:18:13 AM After the DB Call. report_server_consildated_pkg.sp_holdingsummarydetails
+
+24/11/2026 08:18:13 - Customer Cash Account Summary Download Over
+24/11/2026 08:18:15 - 24/11/2026 08:18:13 AM Before the DB Call.
+24/11/2026 08:18:15 AM After the DB Call. report_server_consildated_pkg.sp_cashsummarydetails
+
+24/11/2026 08:18:15 - Customer Cash Account Summary Download Over
+24/11/2026 08:18:15 - 24/11/2026 08:18:15 AM Before the DB Call.
+24/11/2026 08:18:15 AM After the DB Call. pkg_dc_portfolio_eval_rpt.sp_get_cash_ac_summ
+
+24/11/2026 08:18:15 - Customer Cash Account Summary Download Over
+24/11/2026 08:18:15 - Customer (1932549) Portfolio Details Download Started.
+24/11/2026 08:18:15 - 24/11/2026 08:18:15 AM Before the DB Call.
+24/11/2026 08:18:15 AM After the DB Call. pkg_dc_portfolio_eval_rpt.sp_get_portfolio_data
+
+24/11/2026 08:18:15 - Customer Portfolio Details Download Over
+24/11/2026 08:18:16 - 24/11/2026 08:18:15 AM Before the DB Call.
+24/11/2026 08:18:16 AM After the DB Call. report_server_consildated_pkg.sp_cliant_activity_report
+
+24/11/2026 08:18:16 - Customer Cash Account Summary Download Over
+24/11/2026 08:18:16 - Customer Cash Account Summary Download Over
+24/11/2026 08:18:16 - Before exporting report.
+24/11/2026 08:18:18 - After exporting report.
+24/11/2026 08:18:18 - Cash Statement Report Created for Customer: PEREIRA V HARRY - Login: 43689 - Mubasher No: 1932549
+24/11/2026 08:18:18 - Before exporting report.
+24/11/2026 08:18:20 - After exporting report.
+24/11/2026 08:18:20 - Cash Statement Report Created for Customer: PEREIRA V HARRY - Login: 43689 - Mubasher No: 1932549
+24/11/2026 08:18:20 - Cash Statement Report Creation Over
+24/11/2026 08:18:20 - Report Generation is Completed..
+24/11/2026 08:18:20 - Report Generation Over.
+24/11/2026 08:27:43 - Report Generation Starting...
+24/11/2026 08:27:56 - Report Generation Started.
+24/11/2026 08:27:56 - Export Folder 'CR_20261124' is Ready.
+24/11/2026 08:27:56 - Cash Statement Report Creation Started.
+24/11/2026 08:27:56 - ---------------------------------------------------------------------------------------------
+24/11/2026 08:27:56 - 24/11/2026 08:27:56 AM Before the DB Call.
+24/11/2026 08:27:56 AM After the DB Call. report_server_consildated_pkg.sp_get_all_customers
+24/11/2026 08:27:56 AM Before the DB Call.
+24/11/2026 08:27:56 AM After the DB Call. report_server_consildated_pkg.sp_trading_summary_details
+
+24/11/2026 08:27:56 - 24/11/2026 08:27:56 AM Before the DB Call.
+24/11/2026 08:27:56 AM After the DB Call. report_server_consildated_pkg.sp_activity_summary_details
+
+24/11/2026 08:27:56 - Customer Cash Account Summary Download Over
+24/11/2026 08:27:56 - 24/11/2026 08:27:56 AM Before the DB Call.
+24/11/2026 08:27:56 AM After the DB Call. report_server_consildated_pkg.sp_allocation_by_geo_focus
+
+24/11/2026 08:27:56 - Customer Cash Account Summary Download Over
+24/11/2026 08:27:56 - 24/11/2026 08:27:56 AM Before the DB Call.
+24/11/2026 08:27:56 AM After the DB Call. report_server_consildated_pkg.sp_holdingsummarydetails
+
+24/11/2026 08:27:56 - Customer Cash Account Summary Download Over
+24/11/2026 08:27:56 - 24/11/2026 08:27:56 AM Before the DB Call.
+24/11/2026 08:27:56 AM After the DB Call. report_server_consildated_pkg.sp_cashsummarydetails
+
+24/11/2026 08:27:56 - Customer Cash Account Summary Download Over
+24/11/2026 08:27:56 - 24/11/2026 08:27:56 AM Before the DB Call.
+24/11/2026 08:27:56 AM After the DB Call. pkg_dc_portfolio_eval_rpt.sp_get_cash_ac_summ
+
+24/11/2026 08:27:56 - Customer Cash Account Summary Download Over
+24/11/2026 08:27:56 - Customer (1932549) Portfolio Details Download Started.
+24/11/2026 08:27:56 - 24/11/2026 08:27:56 AM Before the DB Call.
+24/11/2026 08:27:56 AM After the DB Call. pkg_dc_portfolio_eval_rpt.sp_get_portfolio_data
+
+24/11/2026 08:27:56 - Customer Portfolio Details Download Over
+24/11/2026 08:27:56 - 24/11/2026 08:27:56 AM Before the DB Call.
+24/11/2026 08:27:56 AM After the DB Call. report_server_consildated_pkg.sp_cliant_activity_report
+
+24/11/2026 08:27:56 - Customer Cash Account Summary Download Over
+24/11/2026 08:27:56 - Customer Cash Account Summary Download Over
+24/11/2026 08:27:56 - Before exporting report.
+24/11/2026 08:27:58 - After exporting report.
+24/11/2026 08:27:58 - Cash Statement Report Created for Customer: PEREIRA V HARRY - Login: 43689 - Mubasher No: 1932549
+24/11/2026 08:27:58 - Before exporting report.
+24/11/2026 08:27:59 - After exporting report.
+24/11/2026 08:27:59 - Cash Statement Report Created for Customer: PEREIRA V HARRY - Login: 43689 - Mubasher No: 1932549
+24/11/2026 08:27:59 - Cash Statement Report Creation Over
+24/11/2026 08:27:59 - Report Generation is Completed..
+24/11/2026 08:27:59 - Report Generation Over.

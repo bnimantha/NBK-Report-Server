@@ -1,0 +1,18 @@
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Servers.ReportServer\bin\Debug\Configs\Config_NBK_DEFAULT.xml
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Servers.ReportServer\bin\Debug\Configs\Config_NBK_INST02.xml
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Servers.ReportServer\bin\Debug\Com.Isi.Servers.ReportServer.NBK.dll
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Servers.ReportServer\bin\Debug\Com.Isi.Servers.ReportServer.NBK.pdb
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.NBK\obj\Debug\Com.Isi.Servers.ReportServer.NBK.csproj.CoreCompileInputs.cache
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.NBK\obj\Debug\Com.Isi.Servers.ReportServer.NBK.csproj.CopyComplete
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.NBK\obj\Debug\Com.Isi.Servers.ReportServer.NBK.dll
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.NBK\obj\Debug\Com.Isi.Servers.ReportServer.NBK.pdb
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.NBK\obj\Debug\Com.Isi.Servers.ReportServer.NBK.csproj.AssemblyReference.cache
+C:\Report_Server\Com.Isi.Servers.ReportServer\bin\Debug\Configs\Config_NBK_DEFAULT.xml
+C:\Report_Server\Com.Isi.Servers.ReportServer\bin\Debug\Configs\Config_NBK_INST02.xml
+C:\Report_Server\Com.Isi.Servers.ReportServer\bin\Debug\Com.Isi.Servers.ReportServer.NBK.dll
+C:\Report_Server\Com.Isi.Servers.ReportServer\bin\Debug\Com.Isi.Servers.ReportServer.NBK.pdb
+C:\Report_Server\Customizations\Com.Isi.Servers.ReportServer.NBK\obj\Debug\Com.Isi.Servers.ReportServer.NBK.csproj.AssemblyReference.cache
+C:\Report_Server\Customizations\Com.Isi.Servers.ReportServer.NBK\obj\Debug\Com.Isi.Servers.ReportServer.NBK.csproj.CoreCompileInputs.cache
+C:\Report_Server\Customizations\Com.Isi.Servers.ReportServer.NBK\obj\Debug\Com.Isi..BBD0F25C.Up2Date
+C:\Report_Server\Customizations\Com.Isi.Servers.ReportServer.NBK\obj\Debug\Com.Isi.Servers.ReportServer.NBK.dll
+C:\Report_Server\Customizations\Com.Isi.Servers.ReportServer.NBK\obj\Debug\Com.Isi.Servers.ReportServer.NBK.pdb

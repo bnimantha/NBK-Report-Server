@@ -1,0 +1,13 @@
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Common.iTextSharp\bin\Debug\Com.Isi.Common.iTextSharp.dll
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Common.iTextSharp\bin\Debug\Com.Isi.Common.iTextSharp.pdb
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Common.iTextSharp\bin\Debug\iTextSharp.xml
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Common.iTextSharp\obj\Debug\Com.Isi.Common.iTextSharp.csproj.CoreCompileInputs.cache
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Common.iTextSharp\obj\Debug\Com.Isi.Common.iTextSharp.dll
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Common.iTextSharp\obj\Debug\Com.Isi.Common.iTextSharp.pdb
+C:\Report_Server\Com.Isi.Common.iTextSharp\bin\Debug\Com.Isi.Common.iTextSharp.dll
+C:\Report_Server\Com.Isi.Common.iTextSharp\bin\Debug\Com.Isi.Common.iTextSharp.pdb
+C:\Report_Server\Com.Isi.Common.iTextSharp\bin\Debug\iTextSharp.xml
+C:\Report_Server\Com.Isi.Common.iTextSharp\obj\Debug\Com.Isi.Common.iTextSharp.csproj.AssemblyReference.cache
+C:\Report_Server\Com.Isi.Common.iTextSharp\obj\Debug\Com.Isi.Common.iTextSharp.csproj.CoreCompileInputs.cache
+C:\Report_Server\Com.Isi.Common.iTextSharp\obj\Debug\Com.Isi.Common.iTextSharp.dll
+C:\Report_Server\Com.Isi.Common.iTextSharp\obj\Debug\Com.Isi.Common.iTextSharp.pdb

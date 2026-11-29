@@ -1,0 +1,540 @@
+<Configuration>
+  <JobList>
+    <JobDefinition>
+      <ReportName>Update Peak Negative</ReportName>
+      <ReportExportName>PN</ReportExportName>
+      <ReportFileName></ReportFileName>
+      <ClassDefinition>UpdatePeakNegative</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>Calculate Today's Revenue</ReportName>
+      <ReportExportName>DR</ReportExportName>
+      <ReportFileName></ReportFileName>
+      <ClassDefinition>DailyRevenue</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>Cash Statement Report</ReportName>
+      <Selected>false</Selected>
+      <JobList>
+    <JobDefinition>
+      <ReportName>Cash Statement Report - Normal</ReportName>
+      <ReportExportName>CS</ReportExportName>
+      <ReportFileName>Cash_Transaction_Statement_NBK</ReportFileName>
+      <ClassDefinition>CashStatement</ClassDefinition>
+      <Selected>false</Selected>    
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>Cash Statement Report - Sub Portfolio</ReportName>
+      <ReportExportName>CS_SUB</ReportExportName>
+      <ReportFileName>Portfolio_Cash_Transaction_Statement_NBK</ReportFileName>
+      <ClassDefinition>PortFolio_CashStatement</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>
+    </JobList>
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>Holding Report</ReportName>
+      <Selected>false</Selected>
+      <JobList>
+        <JobDefinition>
+          <ReportName>Holding Report - Normal</ReportName>
+          <ReportExportName>HS</ReportExportName>
+          <ReportFileName>Holding_Statement_NBK</ReportFileName>
+          <ClassDefinition>HoldingStatement</ClassDefinition>
+          <Selected>false</Selected>
+    </JobDefinition>
+        <JobDefinition>
+          <ReportName>Holding Statement - Sub Portfolio</ReportName>
+          <ReportExportName>HS_SUB</ReportExportName>
+          <ReportFileName>Customer_Holding_Statement_NBK</ReportFileName>
+          <ClassDefinition>CustomerHoldingStatement</ClassDefinition>
+          <Selected>false</Selected>
+        </JobDefinition>
+      </JobList>
+    </JobDefinition>
+
+    <JobDefinition>
+      <ReportName>Portfolio Evaluation Report</ReportName>
+      <Selected>false</Selected>
+      <JobList>
+    <JobDefinition>
+      <ReportName>Portfolio Evaluation Report - Normal</ReportName>
+      <ReportExportName>PE</ReportExportName>
+      <ReportFileName>Portfolio_Evaluation_NBK</ReportFileName>
+      <ClassDefinition>PortfolioEvaluation</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>
+
+    <JobDefinition>
+      <ReportName>Portfolio Evaluation Report - Sub Portfolio</ReportName>
+      <ReportExportName>PE_SUB</ReportExportName>
+      <ReportFileName>Sub_Portfolio_Evaluation_NBK</ReportFileName>
+      <ClassDefinition>SubPortfolioEvaluation</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>
+      </JobList>
+    </JobDefinition>
+
+    <JobDefinition>
+      <ReportName>Portfolio Evaluation Report Mini</ReportName>
+      <Selected>false</Selected>
+      <JobList>
+        <JobDefinition>
+          <ReportName>Portfolio Evaluation Report Mini - Normal</ReportName>
+          <ReportExportName>PE_PLEDGE</ReportExportName>
+          <ReportFileName>Portfolio_Evaluation_NBK</ReportFileName>
+          <ClassDefinition>PortfolioEvaluationMini</ClassDefinition>
+          <Selected>false</Selected>
+        </JobDefinition>
+
+        <JobDefinition>
+          <ReportName>Portfolio Evaluation Report Mini - Sub Portfolio</ReportName>
+          <ReportExportName>PE_PLEDGE</ReportExportName>
+          <ReportFileName>Sub_Portfolio_Evaluation_NBK</ReportFileName>
+          <ClassDefinition>SubPortfolioEvaluationMini</ClassDefinition>
+          <Selected>false</Selected>
+        </JobDefinition>
+      </JobList>
+    </JobDefinition>
+    <!--<JobDefinition>
+      <ReportName>Order Confirmation Report By Order</ReportName>
+      <ReportExportName>OC</ReportExportName>
+      <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+      <ClassDefinition>OrderConfirmation</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>-->
+    <JobDefinition>
+      <ReportName>Order Confirmation Report By Order</ReportName>
+      <Selected>false</Selected>
+      <JobList>
+    <JobDefinition>
+      <ReportName>Order Confirmation Report By Order - Normal</ReportName>
+      <Selected>false</Selected>
+      <JobList>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Order - ADSM</ReportName>
+          <ReportExportName>OC_ADSM</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>OrderConfirmation_Exchange</ClassDefinition>
+          <Filter>ADSM</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+		<JobDefinition>
+          <ReportName>Order Confirmation Report By Order - CASE</ReportName>
+          <ReportExportName>OC_CASE</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>OrderConfirmation_Exchange</ClassDefinition>
+          <Filter>ADSM</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Order - BSE</ReportName>
+          <ReportExportName>OC_BSE</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>OrderConfirmation_Exchange</ClassDefinition>
+          <Filter>BSE</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Order - DFM</ReportName>
+          <ReportExportName>OC_DFM</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>OrderConfirmation_Exchange</ClassDefinition>
+          <Filter>DFM</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Order - DIFX</ReportName>
+          <ReportExportName>OC_DIFX</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>OrderConfirmation_Exchange</ClassDefinition>
+          <Filter>DIFX</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Order - DSM</ReportName>
+          <ReportExportName>OC_DSM</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>OrderConfirmation_Exchange</ClassDefinition>
+          <Filter>DSM</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Order - KSE</ReportName>
+          <ReportExportName>OC_KSE</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>OrderConfirmation_Exchange</ClassDefinition>
+          <Filter>KSE</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Order - MSM</ReportName>
+          <ReportExportName>OC_MSM</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>OrderConfirmation_Exchange</ClassDefinition>
+          <Filter>MSM</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Order - PSE</ReportName>
+          <ReportExportName>OC_PSE</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>OrderConfirmation_Exchange</ClassDefinition>
+          <Filter>PSE</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Order - TDWL</ReportName>
+          <ReportExportName>OC_TDWL</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>OrderConfirmation_Exchange</ClassDefinition>
+          <Filter>TDWL</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+		  <JobDefinition>
+          <ReportName>Order Confirmation Report By Order - ASE</ReportName>
+          <ReportExportName>OC_ASE</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>OrderConfirmation_Exchange</ClassDefinition>
+          <Filter>ASE</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+      </JobList>
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>Order Confirmation Report By Order - Sub Portfolio</ReportName>
+      <Selected>false</Selected>
+      <JobList>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Order - ADSM</ReportName>
+          <ReportExportName>OC_SUB_ADSM</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>PortfolioOrderConfirmation_Exchange</ClassDefinition>
+          <Filter>ADSM</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+		<JobDefinition>
+          <ReportName>Order Confirmation Report By Order - CASE</ReportName>
+          <ReportExportName>OC_SUB_CASE</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>PortfolioOrderConfirmation_Exchange</ClassDefinition>
+          <Filter>CASE</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Order - BSE</ReportName>
+          <ReportExportName>OC_SUB_BSE</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>PortfolioOrderConfirmation_Exchange</ClassDefinition>
+          <Filter>BSE</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Order - DFM</ReportName>
+          <ReportExportName>OC_SUB_DFM</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>PortfolioOrderConfirmation_Exchange</ClassDefinition>
+          <Filter>DFM</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Order - DIFX</ReportName>
+          <ReportExportName>OC_SUB_DIFX</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>PortfolioOrderConfirmation_Exchange</ClassDefinition>
+          <Filter>DIFX</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Order - DSM</ReportName>
+          <ReportExportName>OC_SUB_DSM</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>PortfolioOrderConfirmation_Exchange</ClassDefinition>
+          <Filter>DSM</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Order - KSE</ReportName>
+          <ReportExportName>OC_SUB_KSE</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>PortfolioOrderConfirmation_Exchange</ClassDefinition>
+          <Filter>KSE</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Order - MSM</ReportName>
+          <ReportExportName>OC_SUB_MSM</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>PortfolioOrderConfirmation_Exchange</ClassDefinition>
+          <Filter>MSM</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Order - PSE</ReportName>
+          <ReportExportName>OC_SUB_PSE</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>PortfolioOrderConfirmation_Exchange</ClassDefinition>
+          <Filter>PSE</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Order - TDWL</ReportName>
+          <ReportExportName>OC_SUB_TDWL</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>PortfolioOrderConfirmation_Exchange</ClassDefinition>
+          <Filter>TDWL</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+		 <JobDefinition>
+          <ReportName>Order Confirmation Report By Order - ASE</ReportName>
+          <ReportExportName>OC_SUB_ASE</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>PortfolioOrderConfirmation_Exchange</ClassDefinition>
+          <Filter>ASE</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+      </JobList>
+    </JobDefinition>
+      </JobList>
+    </JobDefinition>
+    <!--<JobDefinition>
+      <ReportName>Order Confirmation Report By Avg. Price</ReportName>
+      <ReportExportName>OCAP</ReportExportName>
+      <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+      <ClassDefinition>OrderConfirmation_By_AvgPrice</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>-->
+
+    <JobDefinition>
+      <ReportName>Order Confirmation Report By Avg. Price</ReportName>
+      <Selected>false</Selected>
+      <JobList>
+    <JobDefinition>
+      <ReportName>Order Confirmation Report By Avg. Price - Normal </ReportName>
+      <Selected>false</Selected>
+      <JobList>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Avg. Price - ADSM</ReportName>
+          <ReportExportName>OCAP_ADSM</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>OrderConfirmation_By_AvgPrice_Exchange</ClassDefinition>
+          <Filter>ADSM</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Avg. Price - BSE</ReportName>
+          <ReportExportName>OCAP_BSE</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>OrderConfirmation_By_AvgPrice_Exchange</ClassDefinition>
+          <Filter>BSE</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Avg. Price - DFM</ReportName>
+          <ReportExportName>OCAP_DFM</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>OrderConfirmation_By_AvgPrice_Exchange</ClassDefinition>
+          <Filter>DFM</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Avg. Price - DIFX</ReportName>
+          <ReportExportName>OCAP_DIFX</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>OrderConfirmation_By_AvgPrice_Exchange</ClassDefinition>
+          <Filter>DIFX</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Avg. Price - DSM</ReportName>
+          <ReportExportName>OCAP_DSM</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>OrderConfirmation_By_AvgPrice_Exchange</ClassDefinition>
+          <Filter>DSM</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Avg. Price - KSE</ReportName>
+          <ReportExportName>OCAP_KSE</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>OrderConfirmation_By_AvgPrice_Exchange</ClassDefinition>
+          <Filter>KSE</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Avg. Price - MSM</ReportName>
+          <ReportExportName>OCAP_MSM</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>OrderConfirmation_By_AvgPrice_Exchange</ClassDefinition>
+          <Filter>MSM</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Avg. Price - PSE</ReportName>
+          <ReportExportName>OCAP_PSE</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>OrderConfirmation_By_AvgPrice_Exchange</ClassDefinition>
+          <Filter>PSE</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Avg. Price - TDWL</ReportName>
+          <ReportExportName>OCAP_TDWL</ReportExportName>
+          <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+          <ClassDefinition>OrderConfirmation_By_AvgPrice_Exchange</ClassDefinition>
+          <Filter>TDWL</Filter>
+          <Selected>false</Selected>
+        </JobDefinition>
+      </JobList>
+    </JobDefinition>
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Avg. Price - Sub Portfolio </ReportName>
+          <Selected>false</Selected>
+          <JobList>
+            <JobDefinition>
+              <ReportName>Order Confirmation Report By Avg. Price - ADSM</ReportName>
+              <ReportExportName>OCAP_SUB_ADSM</ReportExportName>
+              <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+              <ClassDefinition>PortfolioOrderConfirmation_By_AvgPrice_Exchange</ClassDefinition>
+              <Filter>ADSM</Filter>
+              <Selected>false</Selected>
+            </JobDefinition>
+			<JobDefinition>
+              <ReportName>Order Confirmation Report By Avg. Price - CASE</ReportName>
+              <ReportExportName>OCAP_SUB_CASE</ReportExportName>
+              <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+              <ClassDefinition>PortfolioOrderConfirmation_By_AvgPrice_Exchange</ClassDefinition>
+              <Filter>CASE</Filter>
+              <Selected>false</Selected>
+            </JobDefinition>
+            <JobDefinition>
+              <ReportName>Order Confirmation Report By Avg. Price - BSE</ReportName>
+              <ReportExportName>OCAP_SUB_BSE</ReportExportName>
+              <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+              <ClassDefinition>PortfolioOrderConfirmation_By_AvgPrice_Exchange</ClassDefinition>
+              <Filter>BSE</Filter>
+              <Selected>false</Selected>
+            </JobDefinition>
+            <JobDefinition>
+              <ReportName>Order Confirmation Report By Avg. Price - DFM</ReportName>
+              <ReportExportName>OCAP_SUB_DFM</ReportExportName>
+              <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+              <ClassDefinition>PortfolioOrderConfirmation_By_AvgPrice_Exchange</ClassDefinition>
+              <Filter>DFM</Filter>
+              <Selected>false</Selected>
+            </JobDefinition>
+            <JobDefinition>
+              <ReportName>Order Confirmation Report By Avg. Price - DIFX</ReportName>
+              <ReportExportName>OCAP_SUB_DIFX</ReportExportName>
+              <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+              <ClassDefinition>PortfolioOrderConfirmation_By_AvgPrice_Exchange</ClassDefinition>
+              <Filter>DIFX</Filter>
+              <Selected>false</Selected>
+            </JobDefinition>
+            <JobDefinition>
+              <ReportName>Order Confirmation Report By Avg. Price - DSM</ReportName>
+              <ReportExportName>OCAP_SUB_DSM</ReportExportName>
+              <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+              <ClassDefinition>PortfolioOrderConfirmation_By_AvgPrice_Exchange</ClassDefinition>
+              <Filter>DSM</Filter>
+              <Selected>false</Selected>
+            </JobDefinition>
+            <JobDefinition>
+              <ReportName>Order Confirmation Report By Avg. Price - KSE</ReportName>
+              <ReportExportName>OCAP_SUB_KSE</ReportExportName>
+              <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+              <ClassDefinition>PortfolioOrderConfirmation_By_AvgPrice_Exchange</ClassDefinition>
+              <Filter>KSE</Filter>
+              <Selected>false</Selected>
+            </JobDefinition>
+            <JobDefinition>
+              <ReportName>Order Confirmation Report By Avg. Price - MSM</ReportName>
+              <ReportExportName>OCAP_SUB_MSM</ReportExportName>
+              <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+              <ClassDefinition>PortfolioOrderConfirmation_By_AvgPrice_Exchange</ClassDefinition>
+              <Filter>MSM</Filter>
+              <Selected>false</Selected>
+            </JobDefinition>
+            <JobDefinition>
+              <ReportName>Order Confirmation Report By Avg. Price - PSE</ReportName>
+              <ReportExportName>OCAP_SUB_PSE</ReportExportName>
+              <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+              <ClassDefinition>PortfolioOrderConfirmation_By_AvgPrice_Exchange</ClassDefinition>
+              <Filter>PSE</Filter>
+              <Selected>false</Selected>
+            </JobDefinition>
+            <JobDefinition>
+              <ReportName>Order Confirmation Report By Avg. Price - TDWL</ReportName>
+              <ReportExportName>OCAP_SUB_TDWL</ReportExportName>
+              <ReportFileName>Order_Confirmation_NBK</ReportFileName>
+              <ClassDefinition>PortfolioOrderConfirmation_By_AvgPrice_Exchange</ClassDefinition>
+              <Filter>TDWL</Filter>
+              <Selected>false</Selected>
+            </JobDefinition>
+          </JobList>
+        </JobDefinition>
+      </JobList>
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>Negative Balance Memo</ReportName>
+      <ReportExportName>NB</ReportExportName>
+      <ReportFileName>Negative_Balance_NBK</ReportFileName>
+      <ClassDefinition>NegativeBalance</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>
+
+    <!--<JobDefinition>
+      <ReportName>Custodian Fees Memo</ReportName>
+      <ReportExportName>CF</ReportExportName>
+      <ReportFileName>Custodian_Fee_NBK</ReportFileName>
+      <ClassDefinition>CustodianFees</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>Management Fees Memo</ReportName>
+      <ReportExportName>MF</ReportExportName>
+      <ReportFileName>Management_Fee_NBK</ReportFileName>
+      <ClassDefinition>ManagementFees</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>Withdrawal Memo</ReportName>
+      <ReportExportName>WM</ReportExportName>
+      <ReportFileName>Withdrawal_Memo_NBK.rpt</ReportFileName>
+      <ClassDefinition>WithdrawalMemo</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>-->
+	<JobDefinition>
+		  <ReportName>Portfolio Evaluation Report-XML</ReportName>
+		  <ReportExportName>PEX</ReportExportName>
+		  <ReportFileName>Portfolio_Evaluation_NBK</ReportFileName>
+		  <ClassDefinition>PortfolioEvaluation_XML</ClassDefinition>
+		  <Selected>false</Selected>
+	</JobDefinition>
+    
+    <JobDefinition>
+      <ReportName>Sub Portfolio Evaluation Report-XML</ReportName>
+      <ReportExportName>PEX</ReportExportName>
+      <ReportFileName>Sub_Portfolio_Evaluation_NBK</ReportFileName>
+      <ClassDefinition>SubPortfolioEvaluation_XML</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>
+    
+    <!--<JobDefinition>
+      <ReportName>KCC PDF File Splitter</ReportName>
+      <ReportExportName>KCC</ReportExportName>
+      <ReportFileName></ReportFileName>
+      <ClassDefinition>KCCPdfSplitter</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>KCC Weekly PDF File Splitter</ReportName>
+      <ReportExportName>KCCW</ReportExportName>
+      <ReportFileName></ReportFileName>
+      <ClassDefinition>KCCPdfSplitterWeekly</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>-->
+  </JobList>
+</Configuration>

@@ -1,0 +1,103 @@
+<Configuration>
+  <JobList>
+    <JobDefinition>
+      <ReportName>Update Peak Negative</ReportName>
+      <ReportExportName>PN</ReportExportName>
+      <ReportFileName></ReportFileName>
+      <ClassDefinition>UpdatePeakNegative</ClassDefinition>
+      <Selected>true</Selected>
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>Calculate Today's Revenue</ReportName>
+      <ReportExportName>DR</ReportExportName>
+      <ReportFileName></ReportFileName>
+      <ClassDefinition>DailyRevenue</ClassDefinition>
+      <Selected>true</Selected>
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>Cash Statement Report</ReportName>
+      <ReportExportName>CS</ReportExportName>
+      <ReportFileName>Cash_Transaction_Statement_MEFBC</ReportFileName>
+      <ClassDefinition>CashStatement</ClassDefinition>
+      <Selected>true</Selected>
+     </JobDefinition>   
+    <JobDefinition>
+      <ReportName>Holding Report</ReportName>
+      <ReportExportName>HS</ReportExportName>
+      <ReportFileName>Holding_Statement_MEFBC</ReportFileName>
+      <ClassDefinition>HoldingStatement</ClassDefinition>
+      <Selected>true</Selected>
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>Portfolio Evaluation Report</ReportName>
+      <ReportExportName>PE</ReportExportName>
+      <ReportFileName>Portfolio_Evaluation_MEFBC</ReportFileName>
+      <ClassDefinition>PortfolioEvaluation</ClassDefinition>
+      <Selected>true</Selected>
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>Portfolio Evaluation Report Mini</ReportName>
+      <ReportExportName>PE_PLEDGE</ReportExportName>
+      <ReportFileName>Portfolio_Evaluation_MEFBC</ReportFileName>
+      <ClassDefinition>PortfolioEvaluationMini</ClassDefinition>
+      <Selected>true</Selected>
+    </JobDefinition>  
+    <JobDefinition>
+          <ReportName>Order Confirmation Report By Order</ReportName>
+          <Selected>true</Selected>
+          <JobList>
+            <JobDefinition>
+              <ReportName>Order Confirmation Report By Order - KSE</ReportName>
+              <ReportExportName>OC_KSE</ReportExportName>
+              <ReportFileName>Order_Confirmation_MEFBC</ReportFileName>
+              <ClassDefinition>OrderConfirmation_Exchange</ClassDefinition>
+              <Filter>KSE</Filter>
+              <Selected>true</Selected>
+            </JobDefinition>
+          </JobList>
+        </JobDefinition>     
+        <JobDefinition>
+          <ReportName>Order Confirmation Report By Avg. Price</ReportName>
+          <Selected>true</Selected>
+          <JobList>
+            <JobDefinition>
+              <ReportName>Order Confirmation Report By Avg. Price - KSE</ReportName>
+              <ReportExportName>OCAP_KSE</ReportExportName>
+              <ReportFileName>Order_Confirmation_MEFBC</ReportFileName>
+              <ClassDefinition>OrderConfirmation_By_AvgPrice_Exchange</ClassDefinition>
+              <Filter>KSE</Filter>
+              <Selected>true</Selected>
+            </JobDefinition>             
+      </JobList>
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>Negative Balance Memo</ReportName>
+      <ReportExportName>NB</ReportExportName>
+      <ReportFileName>Negative_Balance_MEFBC</ReportFileName>
+      <ClassDefinition>NegativeBalance</ClassDefinition>
+      <Selected>true</Selected>
+    </JobDefinition>   
+    <JobDefinition>
+      <ReportName>Portfolio Evaluation Report-XML</ReportName>
+      <ReportExportName>PEX</ReportExportName>
+      <ReportFileName>Portfolio_Evaluation_MEFBC</ReportFileName>
+      <ClassDefinition>PortfolioEvaluation_XML</ClassDefinition>
+      <Selected>true</Selected>
+    </JobDefinition>    
+    <JobDefinition>
+      <ReportName>KCC PDF File Splitter</ReportName>
+      <ReportExportName>KCC</ReportExportName>
+      <ReportFileName></ReportFileName>
+      <ClassDefinition>KCCPdfSplitter</ClassDefinition>
+      <Selected>true</Selected>
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>KCC Weekly PDF File Splitter</ReportName>
+      <ReportExportName>KCCW</ReportExportName>
+      <ReportFileName></ReportFileName>
+      <ClassDefinition>KCCPdfSplitterWeekly</ClassDefinition>
+      <Selected>true</Selected>
+    </JobDefinition>
+  </JobList>
+  
+</Configuration>

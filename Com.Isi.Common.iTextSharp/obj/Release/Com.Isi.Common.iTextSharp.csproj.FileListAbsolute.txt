@@ -1,0 +1,9 @@
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Common.iTextSharp\bin\Release\Com.Isi.Common.iTextSharp.dll
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Common.iTextSharp\bin\Release\iTextSharp.xml
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Common.iTextSharp\obj\Release\Com.Isi.Common.iTextSharp.csproj.CoreCompileInputs.cache
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Common.iTextSharp\obj\Release\Com.Isi.Common.iTextSharp.dll
+C:\Report_Server\Com.Isi.Common.iTextSharp\bin\Release\Com.Isi.Common.iTextSharp.dll
+C:\Report_Server\Com.Isi.Common.iTextSharp\bin\Release\iTextSharp.xml
+C:\Report_Server\Com.Isi.Common.iTextSharp\obj\Release\Com.Isi.Common.iTextSharp.csproj.CoreCompileInputs.cache
+C:\Report_Server\Com.Isi.Common.iTextSharp\obj\Release\Com.Isi.Common.iTextSharp.dll
+C:\Report_Server\Com.Isi.Common.iTextSharp\obj\Release\Com.Isi.Common.iTextSharp.csproj.AssemblyReference.cache

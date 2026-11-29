@@ -1,0 +1,11 @@
+<Configuration>
+			<JobList>
+       <JobDefinition>
+					<ReportName>Trading Report</ReportName>
+          <ReportExportName>TR</ReportExportName>
+					<ReportFileName>Trading_Report_SFB</ReportFileName>
+					<ClassDefinition>TradingStatement</ClassDefinition>
+					<Selected>false</Selected>
+				</JobDefinition>
+       </JobList>
+</Configuration>

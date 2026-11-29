@@ -1,0 +1,25 @@
+﻿<Configuration>
+  <JobList>
+    <JobDefinition>
+      <ReportName>Trading Statement</ReportName>
+      <ReportExportName>TS</ReportExportName>
+      <ReportFileName>Trading_Statement_SA</ReportFileName>
+      <ClassDefinition>TradingStatement</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>Cash Statement</ReportName>
+      <ReportExportName>CS</ReportExportName>
+      <ReportFileName>Cash_Transaction_Statement_SA</ReportFileName>
+      <ClassDefinition>CashStatement</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>
+    <JobDefinition>
+      <ReportName>Portfolio Summary Statement</ReportName>
+      <ReportExportName>PS</ReportExportName>
+      <ReportFileName>Portfolio_Summary</ReportFileName>
+      <ClassDefinition>PortfolioSummaryStatement</ClassDefinition>
+      <Selected>false</Selected>
+    </JobDefinition>
+  </JobList>
+</Configuration>

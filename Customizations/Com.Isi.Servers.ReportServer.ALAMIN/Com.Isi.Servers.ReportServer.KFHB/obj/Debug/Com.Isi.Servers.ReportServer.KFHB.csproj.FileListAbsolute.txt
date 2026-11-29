@@ -1,0 +1,8 @@
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Servers.ReportServer\bin\Debug\Configs\Config_KFHB.xml
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Servers.ReportServer\bin\Debug\Com.Isi.Servers.ReportServer.KFHB.dll
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Com.Isi.Servers.ReportServer\bin\Debug\Com.Isi.Servers.ReportServer.KFHB.pdb
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.KFHB\obj\Debug\Com.Isi.Servers.ReportServer.KFHB.csproj.AssemblyReference.cache
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.KFHB\obj\Debug\Com.Isi.Servers.ReportServer.KFHB.csproj.CoreCompileInputs.cache
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.KFHB\obj\Debug\Com.Isi.Servers.ReportServer.KFHB.csproj.CopyComplete
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.KFHB\obj\Debug\Com.Isi.Servers.ReportServer.KFHB.dll
+D:\TFS\International AT Solution\Branches\Kuwait\NBK\Report_Server\Customizations\Com.Isi.Servers.ReportServer.KFHB\obj\Debug\Com.Isi.Servers.ReportServer.KFHB.pdb
